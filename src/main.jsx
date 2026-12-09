@@ -352,7 +352,7 @@ function App() {
 
               <a
                 className="button button-ghost"
-                href={`${import.meta.env.BASE_URL}Moch_Dwi_Teguh_CV_Mobile_Developer.pdf`}
+                href={`${import.meta.env.BASE_URL}Moch_Dwi_Teguh_CV.pdf`}
                 download
               >
                 Download CV <Download size={17} />
